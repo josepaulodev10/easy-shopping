@@ -13,4 +13,4 @@
 
 <br>
 
-<img src="https://github.com/josepaulodev10/easy-shopping/blob/master/assets/responsive.png?raw=true">
+<img src="https://github.com/josepaulodev10/easy-shopping/blob/main/assets/responsive.png?raw=true">
