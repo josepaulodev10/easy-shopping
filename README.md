@@ -2,7 +2,7 @@
 
 <br>
 
-<h2>Projeto que aprendi no DevClub</h2>
+<h2>Projeto que aprendi relacionado a responsividade no DevClub</h2>
 
 <br>
 
@@ -13,4 +13,4 @@
 
 <br>
 
-<img src="https://github.com/josepaulodev10/easy-shopping/blob/master/assets/desktop.png?raw=true">
+<img src="https://github.com/josepaulodev10/easy-shopping/blob/master/assets/responsive.png?raw=true">
